@@ -196,7 +196,7 @@ Odsek 4 umožňuje ukladať sankcie samostatne, súbežne aj opakovane a stanovu
 
 Odseky 8 a 9 upravujú splatnosť pokút (30 dní od právoplatnosti, príjem štátneho rozpočtu) a kritériá individualizácie sankcie: závažnosť, rozsah a dĺžku porušenia, mieru zodpovednosti, finančnú situáciu, dosiahnutý zisk alebo odvrátenú stratu, straty klientov a tretích osôb, súčinnosť, preventívne opatrenia a predchádzajúce porušenia. Odseky 10 až 15 upravujú informovanie orgánov tretích štátov, zverejňovanie opatrení a pokút na webovom sídle Národnej banky Slovenska, možnosti odloženia, upustenia od zverejnenia alebo anonymizácie, zverejňovanie informácií o opravných prostriedkoch a oznamovanie nezverejnených sankcií európskemu orgánu dohľadu.
 
-Príklad: Národná banka Slovenska zistí, že samostatný finančný agent dva roky systematicky neposkytoval klientom informácie o odmene podľa § 32 ods. 2 a zarobil tým odhadom 300 000 eur. Môže mu uložiť pokutu až do výšky dvojnásobku tohto zisku, ak je vyšší než suma 5 000 000 eur alebo 5 % obratu, a súčasne nariadiť nápravu a zverejniť porušenie.
+Príklad: Národná banka Slovenska zistí, že samostatný finančný agent dva roky systematicky neposkytoval klientom informácie o odmene podľa § 32 ods. 2 a zarobil tým odhadom 3 000 000 eur. Ak ide o právnickú osobu, zákon v ods. 1 písm. b) umožňuje odvodiť hornú hranicu pokuty nielen od pevnej sumy 5 000 000 eur alebo od 5 % celkového ročného obratu, ale aj od dvojnásobku dosiahnutého zisku, teda až do 6 000 000 eur. Súčasne môže Národná banka Slovenska nariadiť nápravu podľa písm. a) a zverejniť porušenie podľa písm. g).
 
 #### ŠIESTA ČASŤ — SPOLOČNÉ, PRECHODNÉ A ZÁVEREČNÉ USTANOVENIA
 
