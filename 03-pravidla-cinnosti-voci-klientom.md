@@ -100,6 +100,17 @@ Odseky 6 až 8 sa týkajú viazaných a podriadených finančných agentov. Povi
 
 Príklad: Finančný poradca s povolením pre sektor poistenia a sektor poskytovania úverov musí mať poistenie zodpovednosti s limitom najmenej 1 564 610 eur na poistnú udalosť, platné aj v iných členských štátoch, pretože pre sektor poistenia platia vyššie limity podľa odseku 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/120/2021](https://obcan.justice.sk/content/public/item/ca6a44c1-b4ba-4614-a806-3d60d3225b82) — 26. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-120-2021.md)
+  > „Predmetné ustanovenie § 30 zákona č. 186/2009 Z.z. uvádza iba, že finančný poradca a finančný sprostredkovateľ sú zodpovední za škodu spôsobenú pri vykonávaní finančného sprostredkovania alebo finančného poradenstva, neustanovuje, že je potrebné najprv žalovať škodcu a až po neúspešnej snahe je možné vymáhať škodu od žalovaného finančného agenta. Ide totiž o odlišný druh nároku, keďže v jednom prípade ide o plnenie zo zmluvy a v druhom o plnenie zo zodpovednosti za škodu, ktorá žalovanej vyplýva z ustanovenia § 30 zákona č. 186/2009 Z.z.“
+- *NS SR* [4Cdo/26/2018](https://obcan.justice.sk/content/public/item/d621ddfa-33f7-4dd2-8e70-2c8de52a36d0) — 25. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-26-2018.md)
+  > „Priame právo poškodeného na náhradu škody proti poisťovateľovi však z ustanovenia § 30 zákona č. 186/2009 Z.z. nemožno vyvodiť. Neexistencia priameho nároku poškodeného na náhradu škody proti poisťovateľovi potom znamená, že poškodený môže toto právo uplatniť na súde len proti poistenému finančnému agentovi ako škodcovi, ktorý je pasívne vecne legitimovaným subjektom v takomto konaní.“
+- *NS SR* [4Cdo/120/2022](https://obcan.justice.sk/content/public/item/3f4103b5-d2c9-43df-958b-598a80fa52b6) — 14. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-120-2022.md)
+  > „Je teda nepochybné, že samostatný finančný agent zmluvne prevzal na seba v zmysle ustanovenia § 30 ods. 7 zákona č. 186/2009 Z. z. zodpovednosť za škodu spôsobenú podriadeným finančným agentom, pričom k prevzatiu zodpovednosti nedošlo s výhradami, ktoré by spočívali v zavinení podriadeného finančného agenta alebo v kvalifikácii konania podriadeného finančného agenta.“
+  >
+  > „Pokiaľ súdy nižších inštancií dospeli k záveru, že došlo k porušenie právnej povinnosti podriadeného finančného agenta vykonávať finančné sprostredkovanie v súlade s odbornou starostlivosťou a zásadami poctivého obchodného styku v záujme práv a oprávnených záujmov klienta, ktorým konaním sa podriadený finančný agent dopustil trestného činu, za ktorý bol právoplatne odsúdený a zároveň dospeli k záveru, že žalovaná zodpovednosť za škodu spôsobenú podriadeným finančným agentom zmluvne prevzala bez výhrad a obmedzení, možno s ohľadom na vyššie uvedené považovať rozhodnutia nižších súdov v skúmanom kontexte za vecne správne.“
+
 ### § 31 — Oprávnenie získavať osobné údaje a iné informácie od klienta a od zástupcu klienta
 
 **Znenie predpisu:**

@@ -72,6 +72,14 @@ Odsek 3 vylučuje určité osoby. Písmeno a) sa týka vnútroskupinového finan
 
 Príklad: Predajca elektroniky ponúka k televízoru predĺžené poistenie proti poruche s ročným poistným 45 eur. Ide o činnosť mimo pôsobnosti zákona podľa ods. 3 písm. b). Ak by ten istý predajca ponúkal k televízoru aj životné poistenie, výnimka by sa neuplatnila.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/120/2021](https://obcan.justice.sk/content/public/item/ca6a44c1-b4ba-4614-a806-3d60d3225b82) — 26. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-120-2021.md)
+  > „Neobstojí poukaz na ustanovenie § 1 ods. 2 písm. c/ zákona č. 186/2009 Z.z. V danom prípade totiž úplne jednoznačne aktivity žalovanej smerovali k uzavretiu zmluvy, keďže ako uvádza aj sám odvolací súd, žalovaná žalobkyni predložila zmluvu a aj ďalšie pokyny k prevodu finančných prostriedkov.“
+  >
+  > „Výnimku pre bezodplatné finančné sprostredkovanie a finančné poradenstvo podľa písmena i) možno vnímať v spojení s § 2 ods. 5 a § 3 ods. 4 zákona č. 186/2009 Z.z., ktoré uvádzajú, že finančné sprostredkovanie a finančné poradenstvo sú podnikaním v zmysle Obchodného zákonníka. Pojmovým znakom podnikania je, okrem iného, zameranie na dosahovanie zisku. Účelom zákona č. 186/2009 Z.z. je regulovať finančné sprostredkovanie a finančné poradenstvo vykonávané podnikateľským spôsobom, teda ako sústavnú činnosť zameranú na dosahovanie zisku.“
+  *Poznámka:* Rozhodnutie odkazuje na § 3 ods. 4; v aktuálnom znení je pravidlo, že finančné poradenstvo je podnikaním, v § 3 ods. 5.
+
 ### § 2 — Finančné sprostredkovanie
 
 **Znenie predpisu:**
@@ -124,6 +132,12 @@ Odsek 5 kvalifikuje finančné sprostredkovanie ako podnikanie s odkazom na Obch
 
 Príklad: Webový portál umožní používateľovi porovnať ceny povinného zmluvného poistenia vozidla od piatich poisťovní a po kliknutí uzavrie poistnú zmluvu priamo na portáli. Prevádzkovateľ portálu vykonáva finančné sprostredkovanie podľa ods. 1 písm. e) a potrebuje príslušné oprávnenie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/120/2021](https://obcan.justice.sk/content/public/item/ca6a44c1-b4ba-4614-a806-3d60d3225b82) — 26. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-120-2021.md)
+  > „Výnimku pre bezodplatné finančné sprostredkovanie a finančné poradenstvo podľa písmena i) možno vnímať v spojení s § 2 ods. 5 a § 3 ods. 4 zákona č. 186/2009 Z.z., ktoré uvádzajú, že finančné sprostredkovanie a finančné poradenstvo sú podnikaním v zmysle Obchodného zákonníka. Pojmovým znakom podnikania je, okrem iného, zameranie na dosahovanie zisku. Účelom zákona č. 186/2009 Z.z. je regulovať finančné sprostredkovanie a finančné poradenstvo vykonávané podnikateľským spôsobom, teda ako sústavnú činnosť zameranú na dosahovanie zisku. Ak teda v činnosti, ktorá inak napĺňa znaky finančného sprostredkovania a finančného poradenstva, absentuje element odmeny či nepeňažnej odplaty, teda zisku osoby, ktorá túto činnosť vykonáva, nejde o regulovanú činnosť v zmysle zákona.“
+  *Poznámka:* Rozhodnutie odkazuje na § 3 ods. 4; v aktuálnom znení je pravidlo, že finančné poradenstvo je podnikaním, v § 3 ods. 5.
+
 ### § 3 — Finančné poradenstvo
 
 **Znenie predpisu:**
@@ -151,6 +165,12 @@ Odseky 2 až 4 dopĺňajú sektorové špecifiká. V sektore kapitálového trhu
 Odsek 5 rovnako ako § 2 ods. 5 kvalifikuje finančné poradenstvo ako podnikanie. Oprávnením na podnikanie je povolenie Národnej banky Slovenska (§ 18 ods. 1 písm. b)). Zákon zároveň presadzuje prísnu deľbu činností: finančný poradca nemôže vykonávať finančné sprostredkovanie (§ 10 ods. 1) a finančný agent nemôže vykonávať finančné poradenstvo (§ 6 ods. 1).
 
 Príklad: Klient požiada odborníka, aby mu na základe analýzy produktov viacerých bánk a poisťovní zostavil plán zabezpečenia rodiny a následne v jeho mene uzavrel vybrané zmluvy. Ak odborník dostáva odmenu od klienta a vychádza z nestrannej analýzy dostatočného počtu produktov, vykonáva finančné poradenstvo podľa § 3.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/120/2021](https://obcan.justice.sk/content/public/item/ca6a44c1-b4ba-4614-a806-3d60d3225b82) — 26. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-120-2021.md)
+  > „Výnimku pre bezodplatné finančné sprostredkovanie a finančné poradenstvo podľa písmena i) možno vnímať v spojení s § 2 ods. 5 a § 3 ods. 4 zákona č. 186/2009 Z.z., ktoré uvádzajú, že finančné sprostredkovanie a finančné poradenstvo sú podnikaním v zmysle Obchodného zákonníka. Pojmovým znakom podnikania je, okrem iného, zameranie na dosahovanie zisku. Účelom zákona č. 186/2009 Z.z. je regulovať finančné sprostredkovanie a finančné poradenstvo vykonávané podnikateľským spôsobom, teda ako sústavnú činnosť zameranú na dosahovanie zisku. Ak teda v činnosti, ktorá inak napĺňa znaky finančného sprostredkovania a finančného poradenstva, absentuje element odmeny či nepeňažnej odplaty, teda zisku osoby, ktorá túto činnosť vykonáva, nejde o regulovanú činnosť v zmysle zákona.“
+  *Poznámka:* Rozhodnutie odkazuje na § 3 ods. 4; v aktuálnom znení je pravidlo, že finančné poradenstvo je podnikaním, v § 3 ods. 5.
 
 ### § 4 — Vymedzenie niektorých pojmov
 
@@ -341,6 +361,13 @@ Odsek 3 chráni označenie „finančný agent“ vrátane cudzojazyčných prek
 Odsek 4 zabraňuje distribúcii produktov finančných inštitúcií, ktoré nie sú oprávnené pôsobiť na území Slovenskej republiky. Finančný agent tak nesie zodpovednosť aj za overenie oprávnenia svojho zmluvného partnera. Odsek 5 výslovne pripúšťa finančné sprostredkovanie finančným sprostredkovateľom z iného členského štátu v oblasti úverov na bývanie podľa § 11d.
 
 Príklad: Spoločnosť, ktorá nie je zapísaná v registri, si zvolí obchodné meno „FinAgent Plus, s. r. o.“ a ponúka „konzultácie“ v oblasti hypoték. Používanie označenia je v rozpore s odsekom 3 a, ak sa činnosť prejaví napríklad predkladaním ponúk na uzavretie zmlúv o úvere, ide aj o neoprávnené finančné sprostredkovanie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/96/2024](https://obcan.justice.sk/content/public/item/0403da0a-d6ed-4889-a70b-42ab0e0347ac) — 26. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-96-2024.md)
+  > „Kasačný súd v nadväznosti na námietky žalobkyne opätovne zdôrazňuje, že podľa § 6 ods. 1 zákona č. 186/2009 Z. z. je finančných agentom osoba, teda [na základe definície v § 4 písm. j) cit. zák.] fyzická osoba alebo právnická osoba.“
+  >
+  > „Z citovaného § 6 ods. 1 potom vyplýva, že viazaným finančným agentom môže byť tak táto spoločnosť, ako aj žalobkyňa osobne, pretože ide o rozdielne osoby. Žalobkyňa sa tak mýli, pokiaľ sa domnieva, že ona sama a táto spoločnosť sú ten istý finančný agent, resp. že žalobkyňa vykonáva svoju vlastnú činnosť finančného agenta „prostredníctvom“ tejto spoločnosti.“
 
 ### § 7 — Samostatný finančný agent
 
@@ -599,3 +626,8 @@ Odsek 2 zakazuje viazanému investičnému agentovi nakladať s peňažnými pro
 Odsek 3 vylučuje z pôsobnosti zákona zahraničných obchodníkov s cennými papiermi a zahraničné banky z iných členských štátov, ktoré na území Slovenskej republiky využívajú viazaných investičných agentov usadených v domovskom štáte. Na tieto vzťahy sa uplatňuje režim domovského štátu a európsky pas podľa zákona o cenných papieroch.
 
 Príklad: Viazaný investičný agent obchodníka s cennými papiermi prevezme od klienta v hotovosti 5 000 eur „na nákup podielových listov“. Tým porušuje zákaz podľa odseku 2; správny postup je, aby klient uhradil sumu priamo na účet obchodníka s cennými papiermi alebo správcovskej spoločnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/149/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 16. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-149-2022.md)
+  > „Už len na dôvažok zostáva dodať, že odkazy žalobkyne (ale aj žalovanej v jej skorších rozhodnutiach) na § 12 zákona č. 186/2009 Z. z. nie sú príhodné, keďže sa týkajú viazaného investičného agenta, ktorým žalobkyňa nebola. Zákaz výkonu činnosti pre viaceré finančné inštitúcie pre viazaného finančného agenta plynie z § 8 uvedeného zákona“

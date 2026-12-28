@@ -130,6 +130,13 @@ Odsek 14 umožňuje odmietnuť zápis, ak by predpisy štátu, ktorým sa riadi 
 
 Príklad: Banka podá návrh na zápis viazaného finančného agenta v sektore poskytovania úverov, ale nevyplní údaje o odbornom garantovi. Návrh je neúplný, hľadí sa naň, ako keby nebol podaný, a agent nesmie činnosť začať; banka musí podať nový návrh a znovu uhradiť poplatok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/149/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 16. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-149-2022.md)
+  > „Podľa § 14 ods. 7 zákona č. 186/2009 Z. z. je finančný agent oprávnený začať vykonávať finančné sprostredkovanie odo dňa zápisu do príslušného zoznamu v príslušnom podregistri.“
+  >
+  > „Podregistre sú podľa § 13 ods. 1 cit. zák. jednotlivými časťami registra … takže zjednodušene možno povedať, že oprávnenie finančného agenta (vrátane viazaného finančného agenta, porov. cit. § 6 ods. 2 zákona č. 186/2009 Z. z.) vykonávať finančné sprostredkovanie vzniká zápisom do registra.“
+
 ### § 15 — Zmena zápisu v registri
 
 **Znenie predpisu:**
@@ -233,6 +240,12 @@ Odsek 5 ukladá navrhovateľovi povinnosť bez zbytočného odkladu podať návr
 Odseky 7 až 9 upravujú postup. Národná banka Slovenska zruší zápis do piatich pracovných dní od zistenia dôvodu podľa ods. 4 písm. a) až c), f), g) a ods. 6, alebo do 15 dní od prijatia úplného návrhu či žiadosti, a o zrušení elektronicky informuje navrhovateľa alebo žiadateľa. Neúplný návrh alebo žiadosť sa považujú za nepodané. Podľa odseku 10 zaniká oprávnenie agenta dňom zrušenia zápisu, nie dňom skončenia zmluvy s navrhovateľom. Odsek 11 ukladá navrhovateľovi písomne oznámiť agentovi podanie návrhu na zrušenie zápisu. Odsek 12 zakladá povinnosť informovať orgány iných členských štátov pri cezhraničnej činnosti v poistení a odsek 13 splnomocňuje Národnú banku Slovenska vydať opatrenie s podrobnosťami o návrhoch, poplatkoch, registračnom čísle a ďalších náležitostiach registra.
 
 Príklad: Podriadený finančný agent ukončí spoluprácu so samostatným finančným agentom a písomne ho požiada o podanie návrhu na zrušenie zápisu. Ak samostatný finančný agent do 15 dní nekoná, agent podá žiadosť priamo Národnej banke Slovenska podľa ods. 4 písm. e) a po zrušení zápisu môže byť zapísaný iným samostatným finančným agentom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/52/2021](https://obcan.justice.sk/content/public/item/67077161-d84d-482f-b513-35be0bbf8883) — 30. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-52-2021.md)
+  > „V zmysle § 16 ods. 8 zákona č. 186/2009 Z.z. v znení účinnom ku dňu 30.12.2014 (ďalej aj zákon o finančnom sprostredkovaní) oprávnenie žalobcu vykonávať finančné sprostredkovanie podľa tohto zákona, t. j. podnikať (§ 2 ods. 5 tohto zákona) mohlo zaniknúť dvoma spôsobmi: dňom zrušenia zápisu v Registri alebo dňom skončenia platnosti zmluvy, ak tento deň predchádzal dňu zrušenia zápisu v Registri. Tento záver vyplýva priamo a nespochybniteľne z textu predmetného ustanovenia zákona, bez nutnosti použitia kvalifikovaných metód jeho výkladu.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia (§ 16 ods. 8). Podľa aktuálneho § 16 ods. 10 oprávnenie viazaného či podriadeného finančného agenta zaniká len dňom zrušenia zápisu v registri; alternatíva skončenia zmluvy už v texte nie je.
 
 ### § 17 — Evidované údaje a zverejňované údaje
 
